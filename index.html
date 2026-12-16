@@ -36,6 +36,10 @@ body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei
 @media(max-width:1100px){.left-col{border-right:none;padding-right:0}}
 .right-col{padding-left:24px}
 @media(max-width:1100px){.right-col{padding-left:0}}
+/* 上下堆叠变体: 只在指定的两个 section 使用, 左栏在上右栏在下 */
+.two-col.stack{grid-template-columns:1fr;gap:8px}
+.two-col.stack .left-col{border-right:none;padding-right:0}
+.two-col.stack .right-col{padding-left:0}
 
 .gaugebox{display:flex;justify-content:center;align-items:center;padding:10px 0 18px}
 .tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
@@ -167,7 +171,7 @@ ul.adv li::before{content:"▸";position:absolute;left:0;color:#d64545;font-weig
   <!-- 2. 整体市场情绪温度 -->
   <div class="section">
     <h2>2. 整体市场情绪温度</h2>
-    <div class="two-col">
+    <div class="two-col stack">
       <div class="left-col">
         <div class="gaugebox"><svg viewBox="0 0 220 220" width="220" height="220">
   <circle cx="110.0" cy="110.0" r="80" fill="none" stroke="#2b6cb0" stroke-width="16" stroke-dasharray="125.66370614359172 376.99111843077515" stroke-dashoffset="-0.0" opacity="0.20" /><circle cx="110.0" cy="110.0" r="80" fill="none" stroke="#4c8dbe" stroke-width="16" stroke-dasharray="125.66370614359172 376.99111843077515" stroke-dashoffset="-125.66370614359172" opacity="0.20" /><circle cx="110.0" cy="110.0" r="80" fill="none" stroke="#f08c00" stroke-width="16" stroke-dasharray="125.6637061435917 376.9911184307752" stroke-dashoffset="-251.32741228718345" opacity="0.20" /><circle cx="110.0" cy="110.0" r="80" fill="none" stroke="#e8590c" stroke-width="16" stroke-dasharray="50.26548245743669 452.3893421169302" stroke-dashoffset="-376.99111843077515" opacity="0.20" /><circle cx="110.0" cy="110.0" r="80" fill="none" stroke="#d92b2b" stroke-width="16" stroke-dasharray="75.39822368615506 427.25660088821184" stroke-dashoffset="-427.25660088821184" opacity="0.20" />
@@ -191,7 +195,7 @@ ul.adv li::before{content:"▸";position:absolute;left:0;color:#d64545;font-weig
   <!-- 3. 观点来源构成、观点极性分布 -->
   <div class="section">
     <h2>3. 观点来源构成、观点极性分布</h2>
-    <div class="two-col">
+    <div class="two-col stack">
       <div class="left-col">
         <h3 style="margin-top:0">观点来源构成</h3>
         <table class="src-tb"><tr><th>来源</th><th>通道</th><th>抓取条数</th><th>其中当日</th></tr><tr><td>东财股吧(搜索)</td><td class="">散户</td><td>712</td><td>712 <span style="color:#1a9850">(全部当日)</span></td></tr><tr><td>雪球</td><td class="">散户</td><td>350</td><td>350 <span style="color:#1a9850">(全部当日)</span></td></tr><tr><td>淘股吧跟帖</td><td class="">散户</td><td>250</td><td>250 <span style="color:#1a9850">(全部当日)</span></td></tr><tr><td>东财财富号</td><td class="up">大V主播</td><td>114</td><td>114 <span style="color:#1a9850">(全部当日)</span></td></tr><tr><td>淘股吧大V</td><td class="up">大V主播</td><td>73</td><td>73 <span style="color:#1a9850">(全部当日)</span></td></tr><tr><td>雪球大V</td><td class="up">大V主播</td><td>22</td><td>22 <span style="color:#1a9850">(全部当日)</span></td></tr><tr><td>东财博客</td><td class="up">大V主播</td><td>16</td><td>16 <span style="color:#1a9850">(全部当日)</span></td></tr><tr><td>淘股吧论坛</td><td class="up">大V主播</td><td>15</td><td>15 <span style="color:#1a9850">(全部当日)</span></td></tr><tr><td>淘股吧</td><td class="up">大V主播</td><td>3</td><td>3 <span style="color:#1a9850">(全部当日)</span></td></tr></table>
